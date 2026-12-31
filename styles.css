@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  width: 380px;
+  max-width: 100%;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#inputVal,
+#result {
+  width: 100%;
+  height: 48px;
+  padding: 10px;
+  font-size: 20px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+#inputVal {
+  text-align: right;
+}
+
+#result {
+  background: #eee;
+  text-align: left;
+  color: #333;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fnBtns {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.arithBtns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+button {
+  min-height: 45px;
+  padding: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  background: #e6e6e6;
+  transition: background 0.15s;
+}
+
+button:hover {
+  background: #d0d0d0;
+}
+
+button:active {
+  background: #bbb;
+}
+
+.fnBtns button {
+  background: #d9e6f2;
+}
+
+.equals {
+  background: #4b85c5;
+  color: white;
+}
+
+.equals:hover {
+  background: #376da8;
+}
+
+.panel {
+  display: none;
+  margin-top: 18px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  background: #fafafa;
+}
+
+.panel.active {
+  display: block;
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.panelHeader h3 {
+  font-size: 18px;
+}
+
+.closeBtn {
+  min-height: 30px;
+  width: 30px;
+  font-size: 22px;
+  padding: 0;
+  background: #eee;
+}
+
+.variableInputs {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 12px;
+}
+
+.variableInputs input {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+#saveVariableBtn {
+  background: #d9e6f2;
+}
+
+.message {
+  font-size: 13px;
+  margin-bottom: 12px;
+  color: #287a43;
+}
+
+#variableList {
+  margin-top: 10px;
+}
+
+.variableItem,
+.historyItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #eee;
+  border-radius: 5px;
+}
+
+.variableInfo {
+  overflow-wrap: anywhere;
+}
+
+.variableActions {
+  display: flex;
+  gap: 5px;
+}
+
+.variableActions button,
+.historyItem button {
+  min-height: 30px;
+  padding: 5px 9px;
+  font-size: 12px;
+}
+
+.deleteBtn {
+  background: #e57373;
+  color: white;
+}
+
+.editBtn {
+  background: #d9e6f2;
+}
+
+.historyItem {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.historyItem:hover {
+  background: #ddd;
+}
+
+.historyExpression {
+  overflow-wrap: anywhere;
+}
+
+.historyResult {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.clearHistoryBtn {
+  width: 100%;
+  margin-top: 10px;
+  background: #e57373;
+  color: white;
+}
+
+.emptyMessage {
+  color: #777;
+  font-size: 14px;
+  padding: 10px 0;
+}
